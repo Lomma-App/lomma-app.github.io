@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لئمة Lomma — حمّل التطبيق</title>
+<meta name="description" content="لئمة: وصفات طبخ ذكية من المكوّنات اللي عندك. حمّلها من App Store أو Google Play.">
+<meta property="og:title" content="لئمة Lomma — وصفات طبخ ذكية">
+<meta property="og:image" content="https://lomma-app.github.io/lomma-privacy/feature_graphic_1024x500.png">
+<style>
+  :root { --cream:#FAF2E6; --brown:#4A3B30; --terra:#C17A4C; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:var(--cream); color:var(--brown);
+         font-family:-apple-system, "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif; text-align:center; }
+  main { padding:32px 20px; max-width:420px; }
+  h1 { font-size:34px; margin:8px 0 4px; color:var(--terra); }
+  p { font-size:18px; line-height:1.7; margin:0 0 28px; }
+  .stores { display:flex; flex-direction:column; gap:14px; }
+  .stores a { display:block; padding:16px; border-radius:999px; background:var(--brown); color:var(--cream);
+              text-decoration:none; font-size:19px; font-weight:700; }
+  .stores a.alt { background:var(--terra); }
+  footer { margin-top:32px; font-size:14px; }
+  footer a { color:var(--brown); }
+</style>
+<script>
+  (function () {
+    var APP = "https://apps.apple.com/app/id6789752982";
+    var PLAY = "https://play.google.com/store/apps/details?id=com.lomma.app";
+    var ua = navigator.userAgent || "";
+    var iOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    if (iOS) { location.replace(APP); }
+    else if (/Android/i.test(ua)) { location.replace(PLAY); }
+  })();
+</script>
+</head>
+<body>
+<main>
+  <h1>لئمة Lomma</h1>
+  <p>وصفات طبخ ذكية من المكوّنات اللي عندك.<br>5 وحدات مجاناً.</p>
+  <div class="stores">
+    <a href="https://apps.apple.com/app/id6789752982">حمّلها من App Store</a>
+    <a class="alt" href="https://play.google.com/store/apps/details?id=com.lomma.app">حمّلها من Google Play</a>
+  </div>
+  <footer><a href="https://lomma-app.github.io/lomma-privacy/">سياسة الخصوصية</a> · Lomma.app@outlook.com</footer>
+</main>
+</body>
+</html>
